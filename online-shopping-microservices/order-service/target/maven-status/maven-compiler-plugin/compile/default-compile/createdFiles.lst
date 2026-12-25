@@ -1,0 +1,14 @@
+com\ecommerce\orderservice\dto\ProductDto.class
+com\ecommerce\orderservice\controller\OrderController.class
+com\ecommerce\orderservice\exception\GlobalExceptionHandler.class
+com\ecommerce\orderservice\client\UserClient.class
+com\ecommerce\orderservice\dto\OrderRequest.class
+com\ecommerce\orderservice\client\PaymentClient.class
+com\ecommerce\orderservice\repository\OrderRepository.class
+com\ecommerce\orderservice\client\ProductClient.class
+com\ecommerce\orderservice\dto\UserDto.class
+com\ecommerce\orderservice\entity\Order.class
+com\ecommerce\orderservice\OrderServiceApplication.class
+com\ecommerce\orderservice\service\OrderService.class
+com\ecommerce\orderservice\dto\PaymentDto.class
+com\ecommerce\orderservice\exception\OrderNotFoundException.class
